@@ -71,7 +71,7 @@ banco-digital
 # 🔧 Como Executar o Projeto
 1️⃣ Clone o repositório:
 ```bash
-git clone https://github.com/GustavoMD07/BancoDigitalSpring
+git clone https://github.com/gmatachun/BancoDigitalSpring
 cd BancoDigitalSpring
 ```
 
