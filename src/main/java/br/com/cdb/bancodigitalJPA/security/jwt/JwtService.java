@@ -20,7 +20,7 @@ import io.jsonwebtoken.security.Keys;
 @Service
 public class JwtService {
 
-	private final String ChaveSecreta = Base64.getEncoder().encodeToString("mInh4Ch4v3sECrEt4@#1234567890".getBytes());
+	private final String ChaveSecreta = Base64.getEncoder().encodeToString("".getBytes());
 	
 	private Key getChaveAssinatura() {
 		return Keys.hmacShaKeyFor(ChaveSecreta.getBytes());
